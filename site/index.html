@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f6f7f1">
+  <meta name="theme-color" content="#f2f8ff">
   <title>HENUBox · 河小盒 | 河南大学校园工具</title>
   <meta name="description" content="面向河南大学学生的开源 Android 工具。离线课表、上课提醒、空闲教室、待办与专注计时。免费、无广告。">
   <meta property="og:type" content="website">
@@ -17,42 +17,50 @@
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">跳到主要内容</a>
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="shell header-row">
       <a class="brand" href="#top" aria-label="HENUBox 首页"><img src="assets/app-icon.png" width="35" height="35" alt=""><span>HENUBox</span></a>
-      <nav class="site-nav" aria-label="页面导航"><a href="#features">功能</a><a href="#screens">界面</a><a href="#install">安装</a><a href="#contribute">贡献</a></nav>
+      <nav class="site-nav" id="site-nav" aria-label="页面导航"><a href="#top" aria-current="location">首页</a><a href="#features">功能亮点</a><a href="#screens">界面预览</a><a href="#install">安装指南</a><a href="#contribute">参与贡献</a></nav>
       <div class="header-actions">
         <button id="theme-toggle" class="icon-button theme-toggle" type="button" aria-label="切换到深色模式" hidden>
           <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 15.2A8.8 8.8 0 0 1 8.8 3.4a8.8 8.8 0 1 0 11.8 11.8Z"/></svg>
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
         </button>
-        <a class="button header-download" href="#download">下载 <span aria-hidden="true">↓</span></a>
+        <a class="button header-download" href="#download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载 APK</a>
+        <button class="icon-button menu" aria-expanded="false" aria-controls="site-nav" aria-label="展开导航" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
       </div>
     </div>
   </header>
-  <main id="main" class="shell">
+  <main id="main">
     <section class="hero" aria-labelledby="hero-title">
+      <div class="sky" aria-hidden="true"><div class="clouds"></div><div class="campus-scene"></div></div>
+      <div class="shell hero-inner">
       <div class="hero-copy">
-        <p class="hero-platform"><span aria-hidden="true"></span>开源 Android 应用</p>
-        <h1 id="hero-title">河小盒<span>河南大学校园工具</span></h1>
-        <p class="hero-lead">把课表保存在手机，断网也能看。查空闲教室、预约图书馆，再用待办和专注安排好一天。</p>
+        <a class="release" href="https://github.com/moonquake25104/HENUBox/releases/tag/v0.1.3"><span></span> v0.1.3 已发布 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+        <h1 id="hero-title">河小盒<svg class="plane" viewBox="0 0 200 110" aria-hidden="true">
+          <path d="M2 86C56 106 98 64 72 57S47 119 136 50" stroke="#659eff" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 7" fill="none"/>
+          <path d="M110 38 196 7 162 77 144 53 131 65 132 47Z" fill="#4387ff"/>
+          <path d="m131 65 13-12 52-46-64 40Z" fill="#1645bb"/><path d="m132 47 64-40-57 44-8 14Z" fill="#badfff"/><path d="m139 51 23 26 34-70Z" fill="#2865f4"/>
+        </svg><span>把河大装进口袋</span></h1>
+        <p class="hero-lead">为河南大学同学打造的开源校园助手。<br>看课表、找教室、做计划，轻松安排每一天。</p>
         <div class="hero-actions">
-          <a class="button button-mint" href="https://github.com/moonquake25104/HENUBox/releases/download/v0.1.3/HENUBox-0.1.3-artwork.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg> 下载 Android APK</a>
-          <a class="button button-outline" href="https://github.com/moonquake25104/HENUBox">GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button button-mint" href="https://github.com/moonquake25104/HENUBox/releases/download/v0.1.3/HENUBox-0.1.3-artwork.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M1 18a11 11 0 0 1 22 0ZM6 13a1.15 1.15 0 1 0 2.3 0 1.15 1.15 0 1 0-2.3 0Zm9.7 0a1.15 1.15 0 1 0 2.3 0 1.15 1.15 0 1 0-2.3 0Z"/><path d="m5 4 3 5m11-5-3 5" stroke-width="1.5"/></svg>下载 Android 版</a>
+          <a class="button button-outline" href="https://github.com/moonquake25104/HENUBox"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .6a11.65 11.65 0 0 0-3.68 22.7c.58.1.8-.25.8-.56v-2.18c-3.25.7-3.93-1.38-3.93-1.38-.53-1.35-1.3-1.71-1.3-1.71-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.8 2.74 1.28 3.4.98.1-.75.4-1.27.74-1.56-2.59-.3-5.31-1.3-5.31-5.76 0-1.28.45-2.32 1.2-3.14-.12-.3-.52-1.48.12-3.09 0 0 .98-.31 3.21 1.2a11 11 0 0 1 5.84 0c2.22-1.51 3.2-1.2 3.2-1.2.65 1.61.24 2.8.12 3.09a4.53 4.53 0 0 1 1.2 3.14c0 4.47-2.72 5.46-5.32 5.75.42.36.79 1.07.79 2.16v3.21c0 .31.21.67.8.56A11.65 11.65 0 0 0 12 .6Z"/></svg>GitHub <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="hero-details">v0.1.3 <span>·</span> Android 9+ <span>·</span> 免费无广告</p>
+        <p class="hero-details">Android 9+ <span>·</span> 9.6 MiB <span>·</span> 免费无广告</p>
       </div>
       <div class="hero-art">
-        <div class="hero-orbit" aria-hidden="true"></div>
         <div class="device device-back"><img src="assets/timetable.jpg" alt="本周课表，按天和节次查看" width="810" height="1800" decoding="async"></div>
         <div class="device device-front"><img src="assets/home.jpg" alt="河小盒首页，展示今天的课程和待办" width="810" height="1800" fetchpriority="high"></div>
       </div>
+      </div>
     </section>
 
+    <div class="shell">
     <section class="section features" id="features" aria-labelledby="features-title">
-      <header class="section-heading"><h2 id="features-title">一天的安排</h2><p>从课前提醒到自习结束，常用的事随手就能处理。</p></header>
+      <header class="section-heading"><h2 id="features-title">在河大的一天</h2><p>从早八的教室，到晚自习的最后一个番茄钟。</p></header>
       <div class="feature-grid">
         <article class="feature">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4m8-4v4M3 10h18m-13 4h3m-3 3h6"/></svg>
@@ -82,7 +90,7 @@
     </section>
 
     <section class="section" id="screens" aria-labelledby="screens-title">
-      <header class="section-heading"><h2 id="screens-title">看看界面</h2><p>Android 模拟器实拍，画面使用演示数据。</p></header>
+      <header class="section-heading"><h2 id="screens-title">走进河小盒</h2><p>从周课表到专注时光，点开看看每个界面。</p></header>
       <div class="gallery">
         <div class="gallery-controls">
           <nav class="screen-options" aria-label="选择应用截图">
@@ -150,6 +158,7 @@
         </a>
       </div>
     </section>
+    </div>
   </main>
 
   <footer class="site-footer">
